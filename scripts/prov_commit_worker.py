@@ -210,11 +210,25 @@ def drain_round(key, items, deadline, fail_count, retries=3):
     dest = "/tmp/prov_round_%d" % key
     shutil.rmtree(dest, ignore_errors=True)
     os.makedirs(dest, exist_ok=True)
-    ok, bad, skipped = 0, 0, set()
+    # 同板块可能残留多轮/重试产物（schedule 静默时会堆积）：只保留 id 最大的
+    # 最新一份参与映射，旧份在汇总成功后清理，避免一次合并几百份全量历史。
+    by_name = {}
+    for it in items:
+        n = it["name"]
+        if n not in by_name or it["id"] > by_name[n]["id"]:
+            by_name[n] = it
+    chosen = sorted(by_name.values(), key=lambda x: x["id"])
+    chosen_ids = {c["id"] for c in chosen}
+    drop_dups = [it for it in items if it["id"] not in chosen_ids]
+    if drop_dups:
+        print("[去重] 同板块旧产物 %d 份，仅映射最新一份" % len(drop_dups))
+    items = chosen
+    ok, bad, skipped, processed = 0, 0, set(), set()
     for it in items:
         if time.time() >= deadline:
             print("时间预算到点，本轮剩余产物由下次运行继续")
             break
+        processed.add(it["id"])
         d = os.path.join(dest, "%s__%d" % (it["name"], it["id"]))
         for k in range(1, retries + 1):
             try:
@@ -243,13 +257,22 @@ def drain_round(key, items, deadline, fail_count, retries=3):
     if r.returncode:
         print("[warn] 轮次 %s 汇总提交失败，artifact 保留供下轮重试" % label)
         return 0, ok + bad
+    # 只清理「已成功下载 / 明确重试失败跳过 / 去重淘汰」的产物；时间预算中断
+    # 而尚未尝试的产物必须保留供下轮继续，不可静默丢弃该省份本轮数据。
     for it in items:
+        if it["id"] not in processed:
+            continue
         if it["id"] in skipped:
             print("[跳过并清理] %s 单省份失败，本轮不映射" % it["name"])
         try:
             api("DELETE", "/actions/artifacts/%d" % it["id"], repo=it.get("repo"))
         except Exception as e:
             print("[warn] 清理 artifact %s 失败：%s" % (it["name"], str(e)[:120]))
+    for it in drop_dups:
+        try:
+            api("DELETE", "/actions/artifacts/%d" % it["id"], repo=it.get("repo"))
+        except Exception as e:
+            print("[warn] 清理重复产物 %s 失败：%s" % (it["name"], str(e)[:120]))
     shutil.rmtree(dest, ignore_errors=True)
     print("[轮次汇总完成] %s：成功 %d 个省份，跳过 %d 个" % (label, ok, bad))
     return ok, bad

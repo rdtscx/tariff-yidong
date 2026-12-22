@@ -1,9 +1,11 @@
 name: 分省抓取 · 移动 福建（fujian）
 # 分散抓取：本板块一个独立定时任务，沿用现有 移动 抓取管线，只抓 fujian。
-# 十二回节拍：UTC 每 2 小时第 13 分钟 = 北京 0/2/.../22 整点后 13 分钟，
+# 十二回节拍：UTC 每 2 小时第 22 分钟 = 北京 0/2/.../22 整点后 22 分钟，
 # 落在 90 分钟节拍窗口内；129 个任务错峰启动，单板块抓取互不等待。
 # 本任务只上传产物 artifact，写入仓库由 Province Commit Worker 串行完成。
 on:
+  schedule:
+    - cron: "22 */2 * * *"
   workflow_dispatch:
     inputs:
       force:
