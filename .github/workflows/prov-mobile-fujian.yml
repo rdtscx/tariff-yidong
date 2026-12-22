@@ -4,8 +4,6 @@ name: 分省抓取 · 移动 福建（fujian）
 # 落在 90 分钟节拍窗口内；129 个任务错峰启动，单板块抓取互不等待。
 # 本任务只上传产物 artifact，写入仓库由 Province Commit Worker 串行完成。
 on:
-  schedule:
-    - cron: "13 */2 * * *"
   workflow_dispatch:
     inputs:
       force:

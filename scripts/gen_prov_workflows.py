@@ -25,6 +25,7 @@
 import argparse
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -296,11 +297,19 @@ TAIL = '''      - name: 上游降级探测
 '''
 
 
-def render(site, op, data_dir, scope, cname, minute):
+def four_repo_mode():
+    """四站点加速仓库已接入时，主仓库分省任务退化为手动兜底（无自动 schedule）。"""
+    return os.path.isfile(os.path.join(ROOT, ".github", "autorecover", "prov-sources.json"))
+
+
+def render(site, op, data_dir, scope, cname, minute, schedule=True):
     built = "_site/data" if site == "mobile" else data_dir
     s = HEAD.format(op=op, cname=cname, scope=scope, minute=minute, site=site)
     s += SCRAPE[site].format(cname=cname, scope=scope)
     s += TAIL.format(site=site, scope=scope, built=built)
+    if not schedule:
+        # 主仓库手动兜底形态：去掉自动定时，保留 workflow_dispatch(force)
+        s = re.sub(r"  schedule:\n    - cron: \"[^\"]+\"\n", "", s, count=1)
     return s
 
 
@@ -335,30 +344,49 @@ def minute_plan():
     return {wf_name(it[0], it[3]): i // PER_MINUTE for i, it in enumerate(items)}
 
 
-def expected():
+def expected(schedule=None, site=None):
+    """生成分省工作流内容表。
+
+    schedule=None 时按四仓库模式自动决定（主仓库无 schedule、站点仓库有）；
+    指定 site 只返回该站点的工作流，用于分发到对应加速仓库。
+    """
+    if schedule is None:
+        schedule = not four_repo_mode()
     plan = minute_plan()
     out = {}
-    for site, op, data_dir in SITES:
-        for scope, cname in scope_list(site):
-            fn = wf_name(site, scope)
-            out[fn] = render(site, op, data_dir, scope, cname, plan[fn])
+    for s, op, data_dir in SITES:
+        if site and s != site:
+            continue
+        for scope, cname in scope_list(s):
+            fn = wf_name(s, scope)
+            out[fn] = render(s, op, data_dir, scope, cname, plan[fn], schedule=schedule)
     return out
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--site", choices=[s[0] for s in SITES],
+                    help="只生成该站点工作流（分发到对应加速仓库）")
+    ap.add_argument("--out", help="生成到指定目录而非主仓库 .github/workflows")
+    ap.add_argument("--no-schedule", action="store_true",
+                    help="生成手动兜底形态（无自动定时）")
     args = ap.parse_args()
-    exp = expected()
+    schedule = False if args.no_schedule else None
+    if args.out:
+        schedule = not args.no_schedule
+    exp = expected(schedule=schedule, site=args.site)
     errors = []
+    target = args.out or WF_DIR
     for fn, text in exp.items():
-        p = os.path.join(WF_DIR, fn)
+        p = os.path.join(target, fn)
         cur = open(p, encoding="utf-8").read() if os.path.isfile(p) else None
         if cur == text:
             continue
         if args.check:
             errors.append(fn)
         else:
+            os.makedirs(target, exist_ok=True)
             with open(p, "w", encoding="utf-8") as f:
                 f.write(text)
             print("生成", fn)
@@ -368,7 +396,7 @@ def main():
             return 1
         print("分省工作流全部一致：%d 个" % len(exp))
         return 0
-    print("共生成/更新 %d 个分省定时任务" % len(exp))
+    print("共生成/更新 %d 个分省任务" % len(exp))
     return 0
 
 

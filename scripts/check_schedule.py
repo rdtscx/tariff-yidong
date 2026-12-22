@@ -37,7 +37,7 @@ EXPECTED_CRON = "0 */2 * * *"
 CATEGORIES = [
     ("A 四站整站兜底节拍", "每日 12 回，北京 0/2/4/.../22 整点；分散链路停摆时才全量抓取",
      list(FETCH_WORKFLOWS)),
-    ("A2 分省分散抓取", "129 个独立定时任务，0~32 分钟错峰；只抓取并上传产物，不写仓库",
+    ("A2 分省分散抓取", "129 个独立任务；四站点加速仓库各自定时启动并按耗时降序错峰，主仓库仅保留手动兜底",
      PROV_FILES),
     ("A3 分省产物汇聚提交", "每 8 分钟探测，唯一串行消费者；等齐一轮并行任务后一次总结提交并派发省份包同步",
      ["prov-commit-worker.yml"]),
@@ -133,7 +133,10 @@ def main():
             if token not in src:
                 errors.append("%s 缺 %s（%s）" % (f, token, why))
 
-    # 分省分散抓取：129 个任务齐全、cron 错峰、节拍窗口与合并提交脚本齐备
+    # 分省分散抓取：129 个任务齐全、错峰、节拍窗口与产物上传齐备。
+    # 四仓库加速模式下定时任务由四个站点仓库各自承担，主仓库只留手动兜底，
+    # 避免同一板块被主仓库与站点仓库重复抓取。
+    four_repo = os.path.isfile(os.path.join(ROOT, ".github", "autorecover", "prov-sources.json"))
     prov_minutes = []
     for f in PROV_FILES:
         p = os.path.join(WF_DIR, f)
@@ -141,10 +144,16 @@ def main():
             errors.append("缺分省抓取工作流 %s" % f)
             continue
         cs = crons(p)
-        if len(cs) != 1 or not re.match(r"^(\d|[12]\d|3[0-2]) \*/2 \* \* \*$", cs[0]):
-            errors.append("%s cron 应为「<0~32> */2 * * *」，实为 %s" % (f, cs))
-            continue
-        prov_minutes.append(int(cs[0].split()[0]))
+        if four_repo:
+            if cs:
+                errors.append("%s 四仓库加速模式下主仓库不应自动定时启动，实为 %s" % (f, cs))
+            if "workflow_dispatch" not in triggers(p):
+                errors.append("%s 缺 workflow_dispatch 手动兜底" % f)
+        else:
+            if len(cs) != 1 or not re.match(r"^(\d|[12]\d|3[0-2]) \*/2 \* \* \*$", cs[0]):
+                errors.append("%s cron 应为「<0~32> */2 * * *」，实为 %s" % (f, cs))
+                continue
+            prov_minutes.append(int(cs[0].split()[0]))
         src = open(p, encoding="utf-8").read()
         for token, why in (("7200", "2 小时槽边界"), ("5400", "90 分钟节拍窗口"),
                            ("prov_art.tar.gz", "本板块产物打包"),
