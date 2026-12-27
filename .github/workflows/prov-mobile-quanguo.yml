@@ -1,1 +1,170 @@
-bmFtZTog5YiG55yB5oqT5Y+WIMK3IOenu+WKqCDlhajnvZHvvIhxdWFuZ3Vv77yJCiMg5YiG5pWj5oqT5Y+W77ya5pys5p2/5Z2X5LiA5Liq54us56uL5a6a5pe25Lu75Yqh77yM5rK/55So546w5pyJIOenu+WKqCDmipPlj5bnrqHnur/vvIzlj6rmipMgcXVhbmd1b+OAggojIOWNgeS6jOWbnuiKguaLje+8mlVUQyDmr48gMiDlsI/ml7bnrKwgMjcg5YiG6ZKfID0g5YyX5LqsIDAvMi8uLi4vMjIg5pW054K55ZCOIDI3IOWIhumSn++8jAojIOiQveWcqCA5MCDliIbpkp/oioLmi43nqpflj6PlhoXvvJsxMjkg5Liq5Lu75Yqh6ZSZ5bOw5ZCv5Yqo77yM5Y2V5p2/5Z2X5oqT5Y+W5LqS5LiN562J5b6F44CCCiMg5pys5Lu75Yqh5Y+q5LiK5Lyg5Lqn54mpIGFydGlmYWN077yM5YaZ5YWl5LuT5bqT55SxIFByb3ZpbmNlIENvbW1pdCBXb3JrZXIg5Liy6KGM5a6M5oiQ44CCCm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiMjcgKi8yICogKiAqIgogIHdvcmtmbG93X2Rpc3BhdGNoOgogICAgaW5wdXRzOgogICAgICBmb3JjZToKICAgICAgICBkZXNjcmlwdGlvbjogIuW/veeVpeWNgeS6jOWbnuiKguaLjeeql+WPo++8jOW8uuWItueri+WNs+aKk+WPluacrOadv+WdlyIKICAgICAgICB0eXBlOiBib29sZWFuCiAgICAgICAgZGVmYXVsdDogZmFsc2UKICAgICAgYm9vc3Q6CiAgICAgICAgZGVzY3JpcHRpb246ICLnuYHph43mnb/lnZfliIblt6XliqDpgJ/vvJrmlL7lrr3pooTnrpcv6LaF5pe25bm25o+Q6auY5YiG57G75bm25Y+R77yI55Sx5Zub56uZ5ZCv5Yqo6ISa5pys6Ieq5Yqo5Lyg5YWl77yJIgogICAgICAgIHR5cGU6IGJvb2xlYW4KICAgICAgICBkZWZhdWx0OiBmYWxzZQoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgpqb2JzOgogICMg4pSA4pSAIOaKk+WPliArIOS6p+eJqeS4iuS8oO+8muWujOWFqOW5tuihjO+8jOWQhOS7u+WKoeS6kuS4jeetieW+he+8jOS4jeWGmeS7k+W6kyDilIDilIAKICBmZXRjaDoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgICMgdGltZW91dC1taW51dGVzIOW/hemhu+aYr+Wtl+mdouaVsOWtl++8mkdpdEh1YiBBY3Rpb25zIOWvueadoeS7tuihqOi+vuW8j+i/lOWbnueahOWtl+espuS4sgogICAgIyDkvJrliKTkuLrml6DmlYjlt6XkvZzmtYHvvIzov5vogIzkvb/mlbTku73mlofku7bkuKLlpLEgd29ya2Zsb3dfZGlzcGF0Y2gg6Kem5Y+R5ZmoCiAgICAj77yIVjMyIOWunua1i+WKoOmAn+S7kyAxMjkg5Liq5Lu75Yqh5YWo6YOo5rS+5Y+RIEhUVFAgNDIy77yJ44CC57uf5LiA5Y+WIGJvb3N0IOeahCA0NSDliIbpkp/vvIwKICAgICMg6Z2eIGJvb3N0IOeUseeuoee6v+WGhemDqOmihOeul++8iDEyMDBz77yJ5o6n5Yi277yM5LiN5Lya5oqK5Lu75Yqh5ouW6ZW/44CCCiAgICB0aW1lb3V0LW1pbnV0ZXM6IDQ1CiAgICBzdGVwczoKICAgICAgLSB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjUKICAgICAgICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICczLjExJwoKICAgICAgLSBuYW1lOiDljYHkuozlm57oioLmi43pl7jpl6gKICAgICAgICBpZDogZ2F0ZQogICAgICAgIHJ1bjogfAogICAgICAgICAgU0lOQ0U9JCgoICQoZGF0ZSAtdSArJXMpICUgNzIwMCApKQogICAgICAgICAgaWYgWyAiJHt7IGdpdGh1Yi5ldmVudC5pbnB1dHMuZm9yY2UgfX0iID0gInRydWUiIF07IHRoZW4KICAgICAgICAgICAgZWNobyAiZm9yY2U9dHJ1Ze+8muW/veeVpeiKguaLjeeql+WPo++8jOW8uuWItuaJp+ihjOacrOadv+Wdl+aKk+WPliIKICAgICAgICAgICAgZXhpdCAwCiAgICAgICAgICBmaQogICAgICAgICAgaWYgWyAiJFNJTkNFIiAtZ3QgNTQwMCBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gInNraXA9MSIgPj4gIiRHSVRIVUJfT1VUUFVUIgogICAgICAgICAgICBlY2hvICLpnZ7ljYHkuozlm57oioLmi43nqpflj6PvvIjot53mlbTngrkgJCgoU0lOQ0UvNjApKSDliIbpkp/vvInvvIzmnKzova7ot7Pov4ciCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIGVjaG8gIuiKguaLjeagoemqjOmAmui/h++8mui3neacgOi/keWMl+S6rCAwLzIvNC82LzgvMTAvMTIvMTQvMTYvMTgvMjAvMjIg5pW054K5ICQoKFNJTkNFLzYwKSkg5YiG6ZKfIgogICAgICAgICAgZmkKCiAgICAgIC0gbmFtZTog6K6w5b2V5oqT5Y+W5byA5aeL5pe26Ze0CiAgICAgICAgaWQ6IHN0YXJ0CiAgICAgICAgaWY6IHN0ZXBzLmdhdGUub3V0cHV0cy5za2lwICE9ICcxJwogICAgICAgIHJ1bjogfAogICAgICAgICAgZGF0ZSAtdSArJXMgPiAvdG1wL3Byb3Zfc3RhcnQKCiAgICAgIC0gbmFtZTog5oqT5Y+W6ZSZ5bOw5oqW5YqoCiAgICAgICAgaWY6IHN0ZXBzLmdhdGUub3V0cHV0cy5za2lwICE9ICcxJwogICAgICAgIHJ1bjogfAogICAgICAgICAgIyDpq5jotJ/ovb3ku5PlupPnmoQgc2NoZWR1bGUg5Lya6KKrIEdpdEh1YiDmibnph4/lu7bov5/lkI7lkIzml7blkK/liqjvvIwxMjkg6Lev5Lu75YqhCiAgICAgICAgICAjIOeerOaXtuW5tuWPkeaJk+WQkeS4iua4uOW/hee7j+err+eCuSBpbmRleERhdGEg5Lya6Kem5Y+R5pW05L2TIHJlYWQgdGltZW91dAogICAgICAgICAgIyDvvIgyMDI2LTEyLTIyIDEwOjAxIOWMl+S6rCAxMCDkuKrogZTpgJrku7vliqHpm4bkuK3lpLHotKXvvInjgILmjIkgcnVuX2lkIOWBmgogICAgICAgICAgIyAwfjQwIOenkuehruWumuaAp+aKluWKqOaJk+aVo+ivt+axgu+8jOS4jeaUueWPmOWNgeS6jOWbnuiKguaLjeOAgeS4jeWHj+WwkeaKk+WPlua1geeoi+OAggogICAgICAgICAgSj0kKCggJEdJVEhVQl9SVU5fSUQgJSA0MSApKQogICAgICAgICAgaWYgWyAiJHt7IGdpdGh1Yi5ldmVudC5pbnB1dHMuYm9vc3QgfX0iID0gInRydWUiIF07IHRoZW4KICAgICAgICAgICAgIyDnuYHph43mnb/lnZfnlLHlm5vnq5nlkK/liqjohJrmnKzmlbTngrnlubbooYzmtL7lj5HvvIznvKnnn63mipbliqjku6Xlh4/lsJHmlbTova7nrYnlvoUKICAgICAgICAgICAgSj0kKCggJEdJVEhVQl9SVU5fSUQgJSAxMSApKQogICAgICAgICAgZmkKICAgICAgICAgIGVjaG8gIuacrOi9rumUmeWzsOaKluWKqCAke0p9cyIKICAgICAgICAgIHNsZWVwICIkSiIKICAgICAgLSBydW46IHBpcCBpbnN0YWxsIHB5Y3J5cHRvZG9tZQogICAgICAgIGlmOiBzdGVwcy5nYXRlLm91dHB1dHMuc2tpcCAhPSAnMScKCiAgICAgIC0gbmFtZTog5oqT5Y+W56e75YqoIOWFqOe9kSDljZXmnb/lnZflv6vnhacKICAgICAgICBpZjogc3RlcHMuZ2F0ZS5vdXRwdXRzLnNraXAgIT0gJzEnCiAgICAgICAgZW52OgogICAgICAgICAgU0NSQVBFX1NFQ1RJT05TOiAicXVhbmd1byIKICAgICAgICAgIEZFVENIX1dPUktFUlM6ICI1IgogICAgICAgICAgUFJPVklOQ0VfV09SS0VSUzogIjEiCiAgICAgICAgICBGRVRDSF9ERUFETElORV9TRUNPTkRTOiAiMTIwMCIKICAgICAgICAgIEZFVENIX0hUVFBfVElNRU9VVDogIjMwIgogICAgICAgICAgU0VDVElPTl9JTlRFUlZBTDogIjEuMCIKICAgICAgICAgIFNFTEZfTk9USUZZOiAiMCIKICAgICAgICAgIEJPT1NUOiAiJHt7IGdpdGh1Yi5ldmVudC5pbnB1dHMuYm9vc3QgfX0iCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWVvIHBpcGVmYWlsCiAgICAgICAgICBpZiBbICIkQk9PU1QiID0gInRydWUiIF07IHRoZW4KICAgICAgICAgICAgIyBWMzIg57mB6YeN5p2/5Z2X5YiG5bel5Yqg6YCf77ya5YiG57G75bm25Y+RIDXihpI444CB5oiq5q2iIDEyMDDihpIxODAwc+OAgUhUVFAg6LaF5pe2IDMw4oaSNDBzCiAgICAgICAgICAgIGV4cG9ydCBGRVRDSF9XT1JLRVJTPSI4IgogICAgICAgICAgICBleHBvcnQgRkVUQ0hfREVBRExJTkVfU0VDT05EUz0iMTgwMCIKICAgICAgICAgICAgZXhwb3J0IEZFVENIX0hUVFBfVElNRU9VVD0iNDAiCiAgICAgICAgICAgIGVjaG8gIltWMzIg5YiG5bel5Yqg6YCfXSDliIbnsbvlubblj5EgNeKGkjjvvIzmiKrmraIgMTIwMOKGkjE4MDBz77yMSFRUUCDotoXml7YgMzDihpI0MHMiCiAgICAgICAgICBmaQogICAgICAgICAgY2QgcGlwZWxpbmVzL21vYmlsZQogICAgICAgICAgcHl0aG9uMyAtdSBtYWluLnB5IC0tb25jZSAyPiYxIHwgdGFpbCAtMjAwCgogICAgICAtIG5hbWU6IOacrOadv+Wdl+W/q+eFp+aWsOmynOW6pumXqOemgQogICAgICAgIGlmOiBzdGVwcy5nYXRlLm91dHB1dHMuc2tpcCAhPSAnMScKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZQogICAgICAgICAgIyDmipPlj5bohJrmnKzlvILluLjvvIjnvLrkvp3otZYgLyDmupDnq5nmir3po47vvInkuI3lvpfooqvnrqHpgZPlkJ7mjonlkI7mi7/ml6flv6vnhafpnZnpu5jmj5DkuqQKICAgICAgICAgIFNUPSQoc3RhdCAtYyAlWSBwaXBlbGluZXMvbW9iaWxlL3NuYXBzaG90cy9xdWFuZ3VvLmpzb24pCiAgICAgICAgICBTVEFSVD0kKGNhdCAvdG1wL3Byb3Zfc3RhcnQpCiAgICAgICAgICBpZiBbICIkU1QiIC1sdCAiJFNUQVJUIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIjo6ZXJyb3I6OuacrOadv+Wdl+W/q+eFp+acrOi9ruacquabtOaWsO+8iCRTVCA8ICRTVEFSVO+8ie+8jOaLkue7neeUqOaXp+W/q+eFp+aehOW7uuaPkOS6pCIKICAgICAgICAgICAgZXhpdCAxCiAgICAgICAgICBmaQogICAgICAgICAgZWNobyAi5pys5p2/5Z2X5b+r54Wn5bey5pu05paw77yIJChkYXRlIC11IC1kIEAkU1QgKyVGVCVUWinvvIkiCgogICAgICAtIG5hbWU6IOaehOW7uuacrOadv+Wdl+S6p+eJqe+8iOayv+eUqCBidWlsZF9zaXRlLnB577yJCiAgICAgICAgaWY6IHN0ZXBzLmdhdGUub3V0cHV0cy5za2lwICE9ICcxJwogICAgICAgIHJ1bjogfAogICAgICAgICAgc2V0IC1lCiAgICAgICAgICBjZCAiJEdJVEhVQl9XT1JLU1BBQ0UiCiAgICAgICAgICBybSAtcmYgc25hcHNob3RzIF9wcmV2IF9zaXRlCiAgICAgICAgICBta2RpciAtcCBzbmFwc2hvdHMgX3ByZXYKICAgICAgICAgIGNwIC1mIGRhdGEvKi5qc29uIF9wcmV2LyAyPi9kZXYvbnVsbCB8fCB0cnVlCiAgICAgICAgICBjcCAtZiBwaXBlbGluZXMvbW9iaWxlL3NuYXBzaG90cy9xdWFuZ3VvLmpzb24gc25hcHNob3RzL3F1YW5ndW8uanNvbgogICAgICAgICAgIyDlhajnvZHlv6vnhafkvZzkuLogUVcg5bm25YWl5Z+657q/77yI5YyX5Lqs6KeG5Zu+ID0g5YWo572R6YCC55So5YyX5LqsICsg5YyX5Lqs5LiT5bGe77yJ77yMCiAgICAgICAgICAjIOaXtumXtOWAkumAgOS/neaKpOS8muS/neeVmee6v+S4iuWFqOe9keaVsOaNru+8jOS4jeS6p+eUn+WFqOe9keadv+Wdl+eahOS8quWPmOWMluOAggogICAgICAgICAgaWYgWyAtZiBwaXBlbGluZXMvbW9iaWxlL3NuYXBzaG90cy9xdWFuZ3VvLmpzb24gXTsgdGhlbgogICAgICAgICAgICBjcCAtZiBwaXBlbGluZXMvbW9iaWxlL3NuYXBzaG90cy9xdWFuZ3VvLmpzb24gc25hcHNob3RzL3F1YW5ndW8uanNvbgogICAgICAgICAgZmkKICAgICAgICAgIHB5dGhvbjMgc2NyaXB0cy9idWlsZF9zaXRlLnB5IDI+JjEgfCB0YWlsIC00MAogICAgICAgICAgIyDmnKzova7mlrDlv6vnhafpmo/kuqfniankuIrkvKDvvIzkvpvmsYfogZrmj5DkuqTlmajlhpnlm57ku5PlupPvvIjlkKbliJnkuIvkuIDova4KICAgICAgICAgICMg5pe26Ze05YCS6YCA5L+d5oqk5Lya5LiA55u05L+d55WZ5pen5pWw5o2u77yJ44CCCiAgICAgICAgICBjcCAtZiBwaXBlbGluZXMvbW9iaWxlL3NuYXBzaG90cy9xdWFuZ3VvLmpzb24gX3NpdGUvZGF0YS9fc25hcHNob3QuanNvbgogICAgICAtIG5hbWU6IOS4iua4uOmZjee6p+aOoua1iwogICAgICAgIGlkOiBkZWdyYWRlZAogICAgICAgIGlmOiBzdWNjZXNzKCkgJiYgc3RlcHMuZ2F0ZS5vdXRwdXRzLnNraXAgIT0gJzEnCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBpZiBbIC1mIC90bXAvcHJvdl9kZWdyYWRlZCBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gInNraXA9MSIgPj4gIiRHSVRIVUJfT1VUUFVUIgogICAgICAgICAgICBlY2hvICI6Ondhcm5pbmc6OiQoY2F0IC90bXAvcHJvdl9kZWdyYWRlZCnvvJvmnKzova7kuI3miZPljIXkuIrkvKDkuqfnianvvIzmsr/nlKjnur/kuIrmlbDmja4iCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIGVjaG8gIuacrOi9ruaXoOmZjee6p+agh+iusO+8jOato+W4uOaJk+WMheS4iuS8oCIKICAgICAgICAgIGZpCgogICAgICAtIG5hbWU6IOaJk+WMheacrOi9ruS6p+eJqQogICAgICAgIGlmOiBzdWNjZXNzKCkgJiYgc3RlcHMuZ2F0ZS5vdXRwdXRzLnNraXAgIT0gJzEnICYmIHN0ZXBzLmRlZ3JhZGVkLm91dHB1dHMuc2tpcCAhPSAnMScKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZQogICAgICAgICAgY2QgIiRHSVRIVUJfV09SS1NQQUNFIgogICAgICAgICAgU1RBUlQ9JChjYXQgL3RtcC9wcm92X3N0YXJ0KQogICAgICAgICAgU1RBR0U9L3RtcC9wcm92X3N0YWdlCiAgICAgICAgICBybSAtcmYgIiRTVEFHRSIgL3RtcC9wcm92X2FydC50YXIuZ3oKICAgICAgICAgIG1rZGlyIC1wICIkU1RBR0UvaGlzdCIKICAgICAgICAgIGNwIC1mIC90bXAvcHJvdl9zdGFydCAiJFNUQUdFL19wcm92X3N0YXJ0IgogICAgICAgICAgZm9yIGYgaW4gcXVhbmd1by5qc29uIGxhdGVzdC5qc29uIGhpc3RvcnkuanNvbiBoaXN0b3J5X3JlY2VudC5qc29uIF9taXNzLmpzb24gX3NuYXBzaG90Lmpzb247IGRvCiAgICAgICAgICAgIGlmIFsgLWYgIl9zaXRlL2RhdGEvJGYiIF07IHRoZW4gY3AgLWYgIl9zaXRlL2RhdGEvJGYiICIkU1RBR0UvJGYiOyBmaQogICAgICAgICAgZG9uZQogICAgICAgICAgIyDlj6rluKbmnKzova7mlrDlhpnnmoTljoblj7Lor6bmg4XliIbniYfvvIzpgb/lhY3miorlhajnq5nml6fliIbniYfph43lpI3kuIrkvKAKICAgICAgICAgIGlmIFsgLWQgIl9zaXRlL2RhdGEvaGlzdCIgXTsgdGhlbgogICAgICAgICAgICBmaW5kICJfc2l0ZS9kYXRhL2hpc3QiIC1tYXhkZXB0aCAxIC1uYW1lICcqLmpzb24nIC1uZXdlcm10ICJAJFNUQVJUIiBcCiAgICAgICAgICAgICAgLWV4ZWMgY3AgLWYge30gIiRTVEFHRS9oaXN0LyIgXDsKICAgICAgICAgIGZpCiAgICAgICAgICB0ZXN0IC1zICIkU1RBR0UvcXVhbmd1by5qc29uIgogICAgICAgICAgdGFyIC1jemYgL3RtcC9wcm92X2FydC50YXIuZ3ogLUMgIiRTVEFHRSIgLgogICAgICAgICAgZHUgLWggL3RtcC9wcm92X2FydC50YXIuZ3oKCiAgICAgIC0gbmFtZTog5LiK5Lyg5pys6L2u5Lqn54mp77yI5L6b5rGH6IGa5o+Q5Lqk5Zmo5Liy6KGM5YWl5bqT77yJCiAgICAgICAgaWY6IHN1Y2Nlc3MoKSAmJiBzdGVwcy5nYXRlLm91dHB1dHMuc2tpcCAhPSAnMScgJiYgc3RlcHMuZGVncmFkZWQub3V0cHV0cy5za2lwICE9ICcxJwogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IHByb3YtbW9iaWxlLXF1YW5ndW8KICAgICAgICAgIHBhdGg6IC90bXAvcHJvdl9hcnQudGFyLmd6CiAgICAgICAgICByZXRlbnRpb24tZGF5czogMQogICAgICAgICAgaWYtbm8tZmlsZXMtZm91bmQ6IGVycm9yCg==
+name: 分省抓取 · 移动 全网（quanguo）
+# 分散抓取：本板块一个独立定时任务，沿用现有 移动 抓取管线，只抓 quanguo。
+# 十二回节拍：UTC 每 2 小时第 27 分钟 = 北京 0/2/.../22 整点后 27 分钟，
+# 落在 90 分钟节拍窗口内；129 个任务错峰启动，单板块抓取互不等待。
+# 本任务只上传产物 artifact，写入仓库由 Province Commit Worker 串行完成。
+on:
+  schedule:
+    - cron: "27 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "忽略十二回节拍窗口，强制立即抓取本板块"
+        type: boolean
+        default: false
+      boost:
+        description: "繁重板块分工加速：放宽预算/超时并提高分类并发（由四站启动脚本自动传入）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  # ── 抓取 + 产物上传：完全并行，各任务互不等待，不写仓库 ──
+  fetch:
+    runs-on: ubuntu-latest
+    # timeout-minutes 必须是字面数字：GitHub Actions 对条件表达式返回的字符串
+    # 会判为无效工作流，进而使整份文件丢失 workflow_dispatch 触发器
+    #（V32 实测加速仓 129 个任务全部派发 HTTP 422）。统一取 boost 的 45 分钟，
+    # 非 boost 由管线内部预算（1200s）控制，不会把任务拖长。
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 十二回节拍闸门
+        id: gate
+        run: |
+          SINCE=$(( $(date -u +%s) % 7200 ))
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            echo "force=true：忽略节拍窗口，强制执行本板块抓取"
+            exit 0
+          fi
+          if [ "$SINCE" -gt 5400 ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "非十二回节拍窗口（距整点 $((SINCE/60)) 分钟），本轮跳过"
+          else
+            echo "节拍校验通过：距最近北京 0/2/4/6/8/10/12/14/16/18/20/22 整点 $((SINCE/60)) 分钟"
+          fi
+
+      - name: 记录抓取开始时间
+        id: start
+        if: steps.gate.outputs.skip != '1'
+        run: |
+          date -u +%s > /tmp/prov_start
+
+      - name: 抓取错峰抖动
+        if: steps.gate.outputs.skip != '1'
+        run: |
+          # 高负载仓库的 schedule 会被 GitHub 批量延迟后同时启动，129 路任务
+          # 瞬时并发打向上游必经端点 indexData 会触发整体 read timeout
+          # （2026-12-22 10:01 北京 10 个联通任务集中失败）。按 run_id 做
+          # 0~40 秒确定性抖动打散请求，不改变十二回节拍、不减少抓取流程。
+          J=$(( $GITHUB_RUN_ID % 41 ))
+          if [ "${{ github.event.inputs.boost }}" = "true" ]; then
+            # 繁重板块由四站启动脚本整点并行派发，缩短抖动以减少整轮等待
+            J=$(( $GITHUB_RUN_ID % 11 ))
+          fi
+          echo "本轮错峰抖动 ${J}s"
+          sleep "$J"
+      - run: pip install pycryptodome
+        if: steps.gate.outputs.skip != '1'
+
+      - name: 抓取移动 全网 单板块快照
+        if: steps.gate.outputs.skip != '1'
+        env:
+          SCRAPE_SECTIONS: "quanguo"
+          FETCH_WORKERS: "5"
+          PROVINCE_WORKERS: "1"
+          FETCH_DEADLINE_SECONDS: "1200"
+          FETCH_HTTP_TIMEOUT: "30"
+          SECTION_INTERVAL: "1.0"
+          SELF_NOTIFY: "0"
+          BOOST: "${{ github.event.inputs.boost }}"
+        run: |
+          set -eo pipefail
+          if [ "$BOOST" = "true" ]; then
+            # V32 繁重板块分工加速：分类并发 5→8、截止 1200→1800s、HTTP 超时 30→40s
+            export FETCH_WORKERS="8"
+            export FETCH_DEADLINE_SECONDS="1800"
+            export FETCH_HTTP_TIMEOUT="40"
+            echo "[V32 分工加速] 分类并发 5→8，截止 1200→1800s，HTTP 超时 30→40s"
+          fi
+          cd pipelines/mobile
+          python3 -u main.py --once 2>&1 | tail -200
+
+      - name: 本板块快照新鲜度门禁
+        if: steps.gate.outputs.skip != '1'
+        run: |
+          set -e
+          # 抓取脚本异常（缺依赖 / 源站抽风）不得被管道吞掉后拿旧快照静默提交
+          ST=$(stat -c %Y pipelines/mobile/snapshots/quanguo.json)
+          START=$(cat /tmp/prov_start)
+          if [ "$ST" -lt "$START" ]; then
+            echo "::error::本板块快照本轮未更新（$ST < $START），拒绝用旧快照构建提交"
+            exit 1
+          fi
+          echo "本板块快照已更新（$(date -u -d @$ST +%FT%TZ)）"
+
+      - name: 构建本板块产物（沿用 build_site.py）
+        if: steps.gate.outputs.skip != '1'
+        run: |
+          set -e
+          cd "$GITHUB_WORKSPACE"
+          rm -rf snapshots _prev _site
+          mkdir -p snapshots _prev
+          cp -f data/*.json _prev/ 2>/dev/null || true
+          cp -f pipelines/mobile/snapshots/quanguo.json snapshots/quanguo.json
+          # 全网快照作为 QW 并入基线（北京视图 = 全网适用北京 + 北京专属），
+          # 时间倒退保护会保留线上全网数据，不产生全网板块的伪变化。
+          if [ -f pipelines/mobile/snapshots/quanguo.json ]; then
+            cp -f pipelines/mobile/snapshots/quanguo.json snapshots/quanguo.json
+          fi
+          python3 scripts/build_site.py 2>&1 | tail -40
+          # 本轮新快照随产物上传，供汇聚提交器写回仓库（否则下一轮
+          # 时间倒退保护会一直保留旧数据）。
+          cp -f pipelines/mobile/snapshots/quanguo.json _site/data/_snapshot.json
+      - name: 上游降级探测
+        id: degraded
+        if: success() && steps.gate.outputs.skip != '1'
+        run: |
+          if [ -f /tmp/prov_degraded ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "::warning::$(cat /tmp/prov_degraded)；本轮不打包上传产物，沿用线上数据"
+          else
+            echo "本轮无降级标记，正常打包上传"
+          fi
+
+      - name: 打包本轮产物
+        if: success() && steps.gate.outputs.skip != '1' && steps.degraded.outputs.skip != '1'
+        run: |
+          set -e
+          cd "$GITHUB_WORKSPACE"
+          START=$(cat /tmp/prov_start)
+          STAGE=/tmp/prov_stage
+          rm -rf "$STAGE" /tmp/prov_art.tar.gz
+          mkdir -p "$STAGE/hist"
+          cp -f /tmp/prov_start "$STAGE/_prov_start"
+          for f in quanguo.json latest.json history.json history_recent.json _miss.json _snapshot.json; do
+            if [ -f "_site/data/$f" ]; then cp -f "_site/data/$f" "$STAGE/$f"; fi
+          done
+          # 只带本轮新写的历史详情分片，避免把全站旧分片重复上传
+          if [ -d "_site/data/hist" ]; then
+            find "_site/data/hist" -maxdepth 1 -name '*.json' -newermt "@$START" \
+              -exec cp -f {} "$STAGE/hist/" \;
+          fi
+          test -s "$STAGE/quanguo.json"
+          tar -czf /tmp/prov_art.tar.gz -C "$STAGE" .
+          du -h /tmp/prov_art.tar.gz
+
+      - name: 上传本轮产物（供汇聚提交器串行入库）
+        if: success() && steps.gate.outputs.skip != '1' && steps.degraded.outputs.skip != '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prov-mobile-quanguo
+          path: /tmp/prov_art.tar.gz
+          retention-days: 1
+          if-no-files-found: error
